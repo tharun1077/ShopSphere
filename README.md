@@ -37,3 +37,13 @@ built using Java and Spring Boot.
 
 This project uses Git and GitHub for version control.
 Feature development is managed using Git branches.
+
+## Project Architecture
+
+ShopSphere follows a layered architecture:
+
+- Controller: Handles HTTP requests.
+- Service: Contains business logic.
+- Repository: Handles database operations.
+- Entity: Represents database tables.
+- DTO: Transfers data between client and server.
