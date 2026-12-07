@@ -32,3 +32,8 @@ built using Java and Spring Boot.
 1. Configure your database credentials.
 2. Start PostgreSQL.
 3. Run the Spring Boot application.
+
+## Development Workflow
+
+This project uses Git and GitHub for version control.
+Feature development is managed using Git branches.
